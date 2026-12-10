@@ -49,3 +49,4 @@
 /home/achraf2k/Projects/HotelManager/obj/Debug/net10.0/HotelManager.csproj.AssemblyReference.cache
 /home/achraf2k/Projects/HotelManager/obj/Debug/net10.0/HotelMan.D309C9BB.Up2Date
 /home/achraf2k/Projects/HotelManager/bin/Debug/net10.0/Newtonsoft.Json.dll
+/home/achraf2k/Projects/HotelManager/obj/Debug/net10.0/HotelManager.sourcelink.json
